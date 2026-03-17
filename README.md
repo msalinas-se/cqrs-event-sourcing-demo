@@ -1,4 +1,4 @@
-# Day 2 — CQRS + Event Sourcing Demo
+# CQRS + Event Sourcing Demo
 
 > **Stack:** Java 21 · Spring Boot 3.2 · PostgreSQL · Redis · Lombok
 
