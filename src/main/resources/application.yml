@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: cqrs-event-sourcing-demo
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cqrs_bank
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.example.cqrs: DEBUG
